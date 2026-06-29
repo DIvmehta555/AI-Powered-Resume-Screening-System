@@ -1,0 +1,184 @@
+{
+  "software engineer": {
+    "internship": {
+      "required_skills": ["Python", "Java", "C++", "JavaScript", "HTML", "CSS", "Git", "Data Structures", "Algorithms", "OOP"],
+      "preferred_skills": ["React", "Node.js", "SQL", "Linux", "REST API", "GitHub"],
+      "education": ["Computer Science", "Software Engineering", "Information Technology", "Electronics", "B.Tech", "B.E.", "Bachelor"],
+      "experience_keywords": ["project", "internship", "coursework", "academic"],
+      "responsibilities": ["develop software", "write code", "test applications", "debug", "collaborate", "document"]
+    },
+    "entry": {
+      "required_skills": ["Python", "Java", "JavaScript", "React", "Node.js", "SQL", "Git", "REST API", "HTML", "CSS", "Data Structures", "OOP", "Algorithms"],
+      "preferred_skills": ["Docker", "AWS", "MongoDB", "PostgreSQL", "TypeScript", "GitHub Actions", "Linux", "Redis"],
+      "education": ["Computer Science", "Software Engineering", "Information Technology", "B.Tech", "B.E.", "Bachelor"],
+      "experience_keywords": ["developed", "built", "implemented", "designed", "contributed", "collaborated", "internship", "project"],
+      "responsibilities": ["develop features", "write clean code", "unit testing", "code review", "REST APIs", "database design"]
+    },
+    "mid": {
+      "required_skills": ["Python", "Java", "JavaScript", "React", "Node.js", "SQL", "Git", "Docker", "REST API", "AWS", "Microservices", "PostgreSQL", "MongoDB", "TypeScript", "CI/CD"],
+      "preferred_skills": ["Kubernetes", "Redis", "Elasticsearch", "GraphQL", "System Design", "Kafka", "RabbitMQ"],
+      "education": ["Computer Science", "Software Engineering", "B.Tech", "B.E.", "Bachelor", "Master"],
+      "experience_keywords": ["led", "architected", "optimized", "mentored", "delivered", "ownership", "production"],
+      "responsibilities": ["design systems", "lead features", "mentor juniors", "architecture decisions", "performance optimization"]
+    },
+    "senior": {
+      "required_skills": ["System Design", "Architecture", "Python", "Java", "JavaScript", "Docker", "Kubernetes", "AWS", "Microservices", "CI/CD", "PostgreSQL", "Redis", "Kafka", "Team Leadership"],
+      "preferred_skills": ["ML/AI", "Cloud Architecture", "Security", "Cost Optimization", "Multi-region", "Disaster Recovery"],
+      "education": ["Computer Science", "Software Engineering", "B.Tech", "Master", "Ph.D"],
+      "experience_keywords": ["led team", "architected", "scaled", "ownership", "cross-functional", "strategic", "vision"],
+      "responsibilities": ["technical strategy", "team leadership", "architecture", "cross-team collaboration", "hiring"]
+    }
+  },
+  "data scientist": {
+    "internship": {
+      "required_skills": ["Python", "pandas", "numpy", "scikit-learn", "matplotlib", "SQL", "Statistics", "Machine Learning", "Jupyter"],
+      "preferred_skills": ["TensorFlow", "PyTorch", "R", "Tableau", "Power BI", "Seaborn"],
+      "education": ["Computer Science", "Data Science", "Statistics", "Mathematics", "Engineering"],
+      "experience_keywords": ["project", "dataset", "analysis", "model", "research"],
+      "responsibilities": ["analyze data", "build models", "visualize insights", "statistical analysis"]
+    },
+    "entry": {
+      "required_skills": ["Python", "pandas", "numpy", "scikit-learn", "TensorFlow", "SQL", "Statistics", "Machine Learning", "Deep Learning", "Data Visualization"],
+      "preferred_skills": ["PyTorch", "Spark", "Airflow", "MLflow", "AWS", "GCP", "NLP", "Computer Vision"],
+      "education": ["Computer Science", "Data Science", "Statistics", "Mathematics"],
+      "experience_keywords": ["modeled", "predicted", "analyzed", "deployed", "optimized"],
+      "responsibilities": ["build ML models", "data pipelines", "A/B testing", "feature engineering"]
+    },
+    "mid": {
+      "required_skills": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "SQL", "Spark", "Feature Engineering", "Model Deployment", "Statistics", "A/B Testing", "MLOps"],
+      "preferred_skills": ["Kubernetes", "Airflow", "Databricks", "Kafka", "NLP", "Computer Vision", "Reinforcement Learning"],
+      "education": ["Data Science", "Computer Science", "Statistics", "Mathematics", "Master"],
+      "experience_keywords": ["production models", "scaled", "owned", "delivered", "impact"],
+      "responsibilities": ["production ML", "MLOps", "model monitoring", "cross-functional collaboration"]
+    },
+    "senior": {
+      "required_skills": ["Machine Learning", "Deep Learning", "MLOps", "System Design", "Leadership", "Python", "Spark", "Statistics", "Product Sense", "Research"],
+      "preferred_skills": ["Research Publications", "PhD", "Team Leadership", "Strategy"],
+      "education": ["Data Science", "Computer Science", "Statistics", "Master", "Ph.D"],
+      "experience_keywords": ["led", "strategy", "scaled", "research", "published"],
+      "responsibilities": ["ML strategy", "team leadership", "research direction", "stakeholder management"]
+    }
+  },
+  "frontend developer": {
+    "internship": {
+      "required_skills": ["HTML", "CSS", "JavaScript", "React", "Git", "Responsive Design"],
+      "preferred_skills": ["TypeScript", "SASS", "Bootstrap", "TailwindCSS", "Figma"],
+      "education": ["Computer Science", "Software Engineering", "Web Development"],
+      "experience_keywords": ["project", "webpage", "designed", "built", "UI"],
+      "responsibilities": ["build UI components", "responsive design", "cross-browser compatibility"]
+    },
+    "entry": {
+      "required_skills": ["HTML", "CSS", "JavaScript", "React", "TypeScript", "Git", "REST API", "Responsive Design", "TailwindCSS"],
+      "preferred_skills": ["Next.js", "Redux", "GraphQL", "Testing (Jest)", "Webpack", "Performance Optimization"],
+      "education": ["Computer Science", "Software Engineering", "Web Development"],
+      "experience_keywords": ["developed", "built", "implemented", "shipped"],
+      "responsibilities": ["component development", "state management", "API integration", "performance"]
+    },
+    "mid": {
+      "required_skills": ["React", "TypeScript", "Next.js", "State Management", "Testing", "Performance", "REST API", "GraphQL", "CI/CD", "Accessibility"],
+      "preferred_skills": ["Micro frontends", "Design Systems", "Web3", "SSR/SSG"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["led", "architected", "shipped", "production"],
+      "responsibilities": ["architecture", "performance", "mentoring", "design systems"]
+    },
+    "senior": {
+      "required_skills": ["React", "TypeScript", "Architecture", "Performance", "Testing", "Leadership", "Design Systems", "Cross-browser", "Accessibility"],
+      "preferred_skills": ["Team Leadership", "Web Standards", "Browser APIs", "WebAssembly"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["led team", "architected", "strategy", "mentored"],
+      "responsibilities": ["technical leadership", "architecture decisions", "team mentoring", "standards"]
+    }
+  },
+  "backend developer": {
+    "internship": {
+      "required_skills": ["Python", "Java", "Node.js", "SQL", "REST API", "Git", "OOP"],
+      "preferred_skills": ["Django", "Spring Boot", "Express.js", "PostgreSQL", "MongoDB"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["API", "database", "server", "project"],
+      "responsibilities": ["build APIs", "database queries", "backend logic"]
+    },
+    "entry": {
+      "required_skills": ["Python", "Node.js", "Java", "SQL", "REST API", "Git", "PostgreSQL", "MongoDB", "Docker", "Authentication"],
+      "preferred_skills": ["Microservices", "Redis", "AWS", "Message Queues", "GraphQL", "CI/CD"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["developed", "designed", "implemented", "deployed"],
+      "responsibilities": ["REST API development", "database design", "authentication", "testing"]
+    },
+    "mid": {
+      "required_skills": ["Python", "Node.js", "Java", "SQL", "Docker", "Kubernetes", "Microservices", "Redis", "AWS", "CI/CD", "System Design", "REST API", "Message Queues"],
+      "preferred_skills": ["Kafka", "Elasticsearch", "gRPC", "GraphQL", "Security"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["scaled", "optimized", "architected", "led", "production"],
+      "responsibilities": ["system design", "scalability", "performance", "API design", "mentoring"]
+    },
+    "senior": {
+      "required_skills": ["System Design", "Architecture", "Microservices", "Docker", "Kubernetes", "AWS", "Database Design", "Security", "CI/CD", "Leadership"],
+      "preferred_skills": ["Cloud Architecture", "Cost Optimization", "Distributed Systems", "Technical Strategy"],
+      "education": ["Computer Science", "Software Engineering", "Master"],
+      "experience_keywords": ["led", "architected", "scaled", "strategy", "cross-functional"],
+      "responsibilities": ["technical strategy", "team leadership", "architecture", "hiring", "standards"]
+    }
+  },
+  "full stack developer": {
+    "internship": {
+      "required_skills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "SQL", "Git", "REST API"],
+      "preferred_skills": ["MongoDB", "Python", "Bootstrap", "TailwindCSS"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["full stack project", "MERN", "web application"],
+      "responsibilities": ["frontend", "backend", "database", "API integration"]
+    },
+    "entry": {
+      "required_skills": ["React", "Node.js", "JavaScript", "TypeScript", "SQL", "MongoDB", "REST API", "Git", "Docker", "HTML", "CSS"],
+      "preferred_skills": ["Next.js", "PostgreSQL", "AWS", "Redis", "GraphQL", "Testing", "CI/CD"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["developed", "built", "shipped", "end-to-end"],
+      "responsibilities": ["full stack development", "API design", "database", "deployment"]
+    },
+    "mid": {
+      "required_skills": ["React", "Node.js", "TypeScript", "SQL", "MongoDB", "Docker", "AWS", "Microservices", "CI/CD", "System Design", "REST API", "GraphQL"],
+      "preferred_skills": ["Kubernetes", "Redis", "Kafka", "Next.js", "Testing"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["led", "architected", "shipped", "production", "scaled"],
+      "responsibilities": ["full stack architecture", "team collaboration", "deployment", "performance"]
+    },
+    "senior": {
+      "required_skills": ["Architecture", "React", "Node.js", "Microservices", "Docker", "Kubernetes", "AWS", "System Design", "Leadership", "CI/CD"],
+      "preferred_skills": ["Team Leadership", "Technical Strategy", "Multi-cloud", "Security"],
+      "education": ["Computer Science", "Software Engineering"],
+      "experience_keywords": ["led", "strategy", "architected", "scaled", "mentored"],
+      "responsibilities": ["technical leadership", "architecture", "hiring", "strategy"]
+    }
+  },
+  "devops engineer": {
+    "entry": {
+      "required_skills": ["Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Git", "Bash", "Terraform", "Ansible", "Monitoring"],
+      "preferred_skills": ["Jenkins", "GitHub Actions", "GitLab CI", "Prometheus", "Grafana", "ELK Stack"],
+      "education": ["Computer Science", "IT", "Systems Engineering"],
+      "experience_keywords": ["deployed", "automated", "managed", "configured"],
+      "responsibilities": ["CI/CD pipelines", "containerization", "infrastructure", "monitoring"]
+    },
+    "mid": {
+      "required_skills": ["Linux", "Docker", "Kubernetes", "Terraform", "AWS", "CI/CD", "Ansible", "Monitoring", "Security", "Scripting", "IaC"],
+      "preferred_skills": ["GCP", "Azure", "Service Mesh", "Chaos Engineering", "Cost Optimization"],
+      "education": ["Computer Science", "IT", "Systems Engineering"],
+      "experience_keywords": ["automated", "scaled", "optimized", "architected", "reduced"],
+      "responsibilities": ["infrastructure automation", "reliability", "security", "cost optimization"]
+    }
+  },
+  "ml engineer": {
+    "entry": {
+      "required_skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "scikit-learn", "SQL", "Docker", "Git", "Statistics", "Feature Engineering"],
+      "preferred_skills": ["MLflow", "Airflow", "Kubernetes", "AWS", "Spark", "NLP", "Computer Vision"],
+      "education": ["Computer Science", "Data Science", "Statistics", "Mathematics"],
+      "experience_keywords": ["model", "trained", "deployed", "accuracy", "performance"],
+      "responsibilities": ["model training", "deployment", "feature engineering", "data pipelines"]
+    },
+    "mid": {
+      "required_skills": ["Python", "Deep Learning", "TensorFlow", "PyTorch", "MLOps", "Docker", "Kubernetes", "Feature Engineering", "Model Deployment", "AWS", "Spark"],
+      "preferred_skills": ["LLMs", "Transformers", "Reinforcement Learning", "Model Optimization"],
+      "education": ["Computer Science", "Data Science", "Statistics", "Master"],
+      "experience_keywords": ["production", "scaled", "optimized", "delivered", "impact"],
+      "responsibilities": ["production ML", "MLOps platform", "model optimization", "A/B testing"]
+    }
+  }
+}
